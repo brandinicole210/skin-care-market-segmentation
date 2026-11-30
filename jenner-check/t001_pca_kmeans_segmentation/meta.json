@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_pca_kmeans_segmentation",
+  "source_file": "Project_SAS Code_Brandi Rodriguez.sas",
+  "source_blob_sha": "3665bffab21b8c43a26b2d5dc01ce296991b0071",
+  "source_commit": "cf01dfe995b8a54355636fc2b52ca0b4eaeb6b59",
+  "notes": "PCA + K-means segmentation script; the O:\\ fixed-column survey read is replaced by a 60-row mock 'everyone' data step with the same variable names, everything from the female filter onward is the author's code unchanged."
+}

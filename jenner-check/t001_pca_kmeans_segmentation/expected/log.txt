@@ -1,0 +1,379 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Mock respondents standing in for the O:\ survey file: same variable names,
+4             one 0/1 indicator per answer level, gender missing = female. */
+5          DATA everyone;
+6          do my_id = 1 to 60;
+7            naturalbeauty_agree_alot=.; naturalbeauty_agree_little=.; naturalbeauty_neither=.; naturalbeauty_disagree_little=.; naturalbeauty_disagree_alot=.;
+8            localgrown_agree_alot=.; localgrown_agree_little=.; localgrown_neither=.; localgrown_disagree_little=.; localgrown_disagree_alot=.;
+9            artificial_agree_alot=.; artificial_agree_little=.; artificial_neither=.; artificial_disagree_little=.; artificial_disagree_alot=.;
+10           nutritional_agree_alot=.; nutritional_agree_little=.; nutritional_neither=.; nutritional_disagree_little=.; nutritional_disagree_alot=.;
+11           lookyoung_agree_alot=.; lookyoung_agree_little=.; lookyoung_neither=.; lookyoung_disagree_little=.; lookyoung_disagree_alot=.;
+12           spendwhatever_agree_alot=.; spendwhatever_agree_little=.; spendwhatever_neither=.; spendwhatever_disagree_little=.; spendwhatever_disagree_alot=.;
+13           attractive_agree_alot=.; attractive_agree_little=.; attractive_neither=.; attractive_disagree_little=.; attractive_disagree_alot=.;
+14           fashion_agree_alot=.; fashion_agree_little=.; fashion_neither=.; fashion_disagree_little=.; fashion_disagree_alot=.;
+15           socialmedia_agree_alot=.; socialmedia_agree_little=.; socialmedia_neither=.; socialmedia_disagree_little=.; socialmedia_disagree_alot=.;
+16           ad_recall_agree_alot=.; ad_recall_agree_little=.; ad_recall_neither=.; ad_recall_disagree_little=.; ad_recall_disagree_alot=.;
+17           price_agree_alot=.; price_agree_little=.; price_neither=.; price_disagree_little=.; price_disagree_alot=.;
+18           careful_agree_alot=.; careful_agree_little=.; careful_neither=.; careful_disagree_little=.; careful_disagree_alot=.;
+19           gender=.; clinique=.; sephora=.; ulta=.; apparel=.; bravo=.; onlineinfo=.; orderonline=.; cigarettes=.; reason_antiage=.;
+20           k = mod(my_id*7,5); if k=0 then naturalbeauty_agree_alot=1; else if k=1 then naturalbeauty_agree_little=1; else if k=2 then naturalbeauty_neither=1; else if k=3 then naturalbeauty_disagree_little=1; else naturalbeauty_disagree_alot=1;
+21           k = mod(my_id*3+1,5); if k=0 then localgrown_agree_alot=1; else if k=1 then localgrown_agree_little=1; else if k=2 then localgrown_neither=1; else if k=3 then localgrown_disagree_little=1; else localgrown_disagree_alot=1;
+22           k = mod(my_id*11+2,5); if k=0 then artificial_agree_alot=1; else if k=1 then artificial_agree_little=1; else if k=2 then artificial_neither=1; else if k=3 then artificial_disagree_little=1; else artificial_disagree_alot=1;
+23           k = mod(my_id*13+3,5); if k=0 then nutritional_agree_alot=1; else if k=1 then nutritional_agree_little=1; else if k=2 then nutritional_neither=1; else if k=3 then nutritional_disagree_little=1; else nutritional_disagree_alot=1;
+24           k = mod(my_id*17+1,5); if k=0 then lookyoung_agree_alot=1; else if k=1 then lookyoung_agree_little=1; else if k=2 then lookyoung_neither=1; else if k=3 then lookyoung_disagree_little=1; else lookyoung_disagree_alot=1;
+25           k = mod(my_id*19+4,5); if k=0 then spendwhatever_agree_alot=1; else if k=1 then spendwhatever_agree_little=1; else if k=2 then spendwhatever_neither=1; else if k=3 then spendwhatever_disagree_little=1; else spendwhatever_disagree_alot=1;
+26           k = mod(my_id*23+2,5); if k=0 then attractive_agree_alot=1; else if k=1 then attractive_agree_little=1; else if k=2 then attractive_neither=1; else if k=3 then attractive_disagree_little=1; else attractive_disagree_alot=1;
+27           k = mod(my_id*29+3,5); if k=0 then fashion_agree_alot=1; else if k=1 then fashion_agree_little=1; else if k=2 then fashion_neither=1; else if k=3 then fashion_disagree_little=1; else fashion_disagree_alot=1;
+28           k = mod(my_id*31+4,5); if k=0 then socialmedia_agree_alot=1; else if k=1 then socialmedia_agree_little=1; else if k=2 then socialmedia_neither=1; else if k=3 then socialmedia_disagree_little=1; else socialmedia_disagree_alot=1;
+29           k = mod(my_id*37+1,5); if k=0 then ad_recall_agree_alot=1; else if k=1 then ad_recall_agree_little=1; else if k=2 then ad_recall_neither=1; else if k=3 then ad_recall_disagree_little=1; else ad_recall_disagree_alot=1;
+30           k = mod(my_id*41+2,5); if k=0 then price_agree_alot=1; else if k=1 then price_agree_little=1; else if k=2 then price_neither=1; else if k=3 then price_disagree_little=1; else price_disagree_alot=1;
+31           k = mod(my_id*43+3,5); if k=0 then careful_agree_alot=1; else if k=1 then careful_agree_little=1; else if k=2 then careful_neither=1; else if k=3 then careful_disagree_little=1; else careful_disagree_alot=1;
+32           if mod(my_id,4)=0 then clinique=1; if mod(my_id,3)=0 then sephora=1; if mod(my_id,5)<2 then ulta=1;
+33           if mod(my_id,7)=0 then apparel=1; if mod(my_id,6)<2 then bravo=1; if mod(my_id,2)=0 then onlineinfo=1;
+34           if mod(my_id,9)<3 then orderonline=1; if mod(my_id,8)=0 then cigarettes=1; if mod(my_id,5)=0 then reason_antiage=1;
+35           output;
+36         end;
+37         drop k;
+38         run;
+NOTE: DATA WORK.EVERYONE
+
+
+NOTE: The data set WORK.EVERYONE has 60 observations and 71 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+39
+40         /*filter for target population (women)*/
+41         DATA females;
+42         set everyone;
+43         if gender = .;
+44         run;
+NOTE: DATA WORK.FEMALES
+
+
+NOTE: There were 60 observations read from the data set WORK.EVERYONE.
+NOTE: The data set WORK.FEMALES has 60 observations and 71 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+45
+46         DATA myvariables;
+47         set females;
+48
+49         if gender = . then gender = 0;
+50         if gender = 1 then gender = 1;
+51         label gender = "Gender";
+52
+53         if clinique = . then clinique = 0;
+54         if clinique = 1 then clinique = 1;
+55         label clinique = "The brand I use most often for moisturizers/creams/lotions is Clinique";
+56
+57         if naturalbeauty_agree_alot = 1 then naturalbeauty = 5;
+58         if naturalbeauty_agree_little = 1 then naturalbeauty = 4;
+59         if naturalbeauty_neither = 1 then naturalbeauty = 3;
+60         if naturalbeauty_disagree_little = 1 then naturalbeauty = 2;
+61         if naturalbeauty_disagree_alot = 1 then naturalbeauty = 1;
+62         label naturalbeauty = "When I shop for health and beauty care products, I look for organic/natural items";
+63
+64         if localgrown_agree_alot = 1 then localgrown = 5;
+65         if localgrown_agree_little = 1 then localgrown = 4;
+66         if localgrown_neither = 1 then localgrown = 3;
+67         if localgrown_disagree_little = 1 then localgrown = 2;
+68         if localgrown_disagree_alot = 1 then localgrown = 1;
+69         label localgrown = "I make an effort to buy locally grown food";
+70
+71         if artificial_agree_alot = 1 then artificial = 5;
+72         if artificial_agree_little = 1 then artificial = 4;
+73         if artificial_neither = 1 then artificial = 3;
+74         if artificial_disagree_little = 1 then artificial = 2;
+75         if artificial_disagree_alot = 1 then artificial = 1;
+76         label artificial = "I prefer foods without artificial additives";
+77
+78         if nutritional_agree_alot = 1 then nutritional = 5;
+79         if nutritional_agree_little = 1 then nutritional = 4;
+80         if nutritional_neither = 1 then nutritional = 3;
+81         if nutritional_disagree_little = 1 then nutritional = 2;
+82         if nutritional_disagree_alot = 1 then nutritional = 1;
+83         label nutritional = "Nutritional value is the most important factor in the foods I eat";
+84
+85         if lookyoung_agree_alot = 1 then lookyoung = 5;
+86         if lookyoung_agree_little = 1 then lookyoung = 4;
+87         if lookyoung_neither = 1 then lookyoung = 3;
+88         if lookyoung_disagree_little = 1 then lookyoung = 2;
+89         if lookyoung_disagree_alot = 1 then lookyoung = 1;
+90         label lookyoung = "It is important to keep looking young";
+91
+92         if spendwhatever_agree_alot = 1 then spendwhatever = 5;
+93         if spendwhatever_agree_little = 1 then spendwhatever = 4;
+94         if spendwhatever_neither = 1 then spendwhatever = 3;
+95         if spendwhatever_disagree_little = 1 then spendwhatever = 2;
+96         if spendwhatever_disagree_alot = 1 then spendwhatever = 1;
+97         label spendwhatever= "I will spend whatever I have to, to make myself look younger";
+98
+99         if attractive_agree_alot = 1 then attractive = 5;
+100        if attractive_agree_little = 1 then attractive = 4;
+101        if attractive_neither = 1 then attractive = 3;
+102        if attractive_disagree_little = 1 then attractive = 2;
+103        if attractive_disagree_alot = 1 then attractive = 1;
+104        label attractive = "It is important to look attractive to others";
+105
+106        if fashion_agree_alot = 1 then fashion = 5;
+107        if fashion_agree_little = 1 then fashion = 4;
+108        if fashion_neither = 1 then fashion = 3;
+109        if fashion_disagree_little = 1 then fashion = 2;
+110        if fashion_disagree_alot = 1 then fashion = 1;
+111        label fashion = "I keep up with changes in styles and fashions";
+112
+113        if socialmedia_agree_alot = 1 then socialmedia = 5;
+114        if socialmedia_agree_little = 1 then socialmedia = 4;
+115        if socialmedia_neither = 1 then socialmedia = 3;
+116        if socialmedia_disagree_little = 1 then socialmedia = 2;
+117        if socialmedia_disagree_alot = 1 then socialmedia = 1;
+118        label socialmedia = "I like to follow my favorite brands or companies on social media/networking sites";
+119
+120        if ad_recall_agree_alot = 1 then ad_recall = 5;
+121        if ad_recall_agree_little = 1 then ad_recall = 4;
+122        if ad_recall_neither = 1 then ad_recall = 3;
+123        if ad_recall_disagree_little = 1 then ad_recall = 2;
+124        if ad_recall_disagree_alot = 1 then ad_recall = 1;
+125        label ad_recall = "I remember advertised products when shopping";
+126
+127        if price_agree_alot = 1 then price = 5;
+128        if price_agree_little = 1 then price = 4;
+129        if price_neither = 1 then price = 3;
+130        if price_disagree_little = 1 then price = 2;
+131        if price_disagree_alot = 1 then price = 1;
+132        label price = "Price isn't the most important factor - it is getting exactly what I want";
+133
+134        if careful_agree_alot = 1 then careful = 5;
+135        if careful_agree_little = 1 then careful = 4;
+136        if careful_neither = 1 then careful = 3;
+137        if careful_disagree_little = 1 then careful = 2;
+138        if careful_disagree_alot = 1 then careful = 1;
+139        label careful = "I'm careful with money";
+140
+141        if sephora = . then sephora = 0;
+142        if sephora = 1 then sephora = 1;
+143        label sephora = "I've shopped at Sephora in the last 30 days";
+144
+145        if ulta = . then ulta = 0;
+146        if ulta = 1 then ulta = 1;
+147        label ulta = "I've shopped at Ulta in the last 30 days";
+148
+149        if apparel = . then apparel = 0;
+150        if apparel = 1 then apparel = 1;
+151        label apparel = "I’ve spent $1000 or more on women’s apparel in the last three months";
+152
+153        if bravo = . then bravo = 0;
+154        if bravo = 1 then bravo = 1;
+155        label bravo = "I've viewed Bravo in the last 7 days";
+156
+157        if onlineinfo = . then onlineinfo = 0;
+158        if onlineinfo = 1 then onlineinfo = 1;
+159        label onlineinfo = "I have gathered information online for shopping in the last 30 days";
+160
+161        if orderonline = . then orderonline = 0;
+162        if orderonline = 1 then orderonline = 1;
+163        label orderonline = "I've ordered cosmetics online in the last 3 months";
+164
+165        if cigarettes = . then cigarettes = 0;
+166        if cigarettes = 1 then cigarettes = 1;
+167        label cigarettes = "I smoke cigarettes";
+168
+169        if reason_antiage = . then reason_antiage = 0;
+170        if reason_antiage = 1 then reason_antiage = 1;
+171        label reason_antiage = "I use facial cleansing/medicated products/toners for anti-aging";
+172
+173        /*Format variables*/
+174        PROC FORMAT;
+NOTE: DATA WORK.MYVARIABLES
+
+
+NOTE: There were 60 observations read from the data set WORK.FEMALES.
+NOTE: The data set WORK.MYVARIABLES has 60 observations and 83 variables.
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+175        value MorF
+176        	0 = "female"
+177        	1 = "male";
+178
+179        value yesno
+180        	0 = "no"
+181        	1 = "yes";
+182
+183        value fivescale
+184        	5 = "agree alot"
+185        	4 = "agree a little"
+186        	3 = "neither agree nor disagree"
+187        	2 = "disagree a little"
+188        	1 = "disagree alot";
+189        run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT MorF defined (2 ranges).
+NOTE: FORMAT yesno defined (2 ranges).
+NOTE: FORMAT fivescale defined (5 ranges).
+190
+191        /*Frequency Tables*/
+192        PROC FREQ data=myvariables;
+193        format gender MorF.;
+194        tables gender;
+195
+196        format clinique yesno.;
+197        tables clinique;
+198
+199        format naturalbeauty localgrown artificial nutritional lookyoung spendwhatever attractive fashion socialmedia ad_recall fivescale.;
+200        tables naturalbeauty localgrown artificial nutritional lookyoung spendwhatever attractive fashion socialmedia ad_recall;
+201
+202        format sephora ulta apparel bravo onlineinfo orderonline cigarettes reason_antiage yesno.;
+203        tables sephora ulta apparel bravo onlineinfo orderonline cigarettes reason_antiage;
+204        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+205
+206        /*PCA Factor Analysis*/
+207        PROC FACTOR data = myvariables
+208        maxiter=100
+209        method=principal
+210        mineigen=1
+211        rotate=varimax
+212        scree
+213        score
+214        print
+215        nfactors=8
+216        out = myvariables;
+217        var naturalbeauty localgrown artificial nutritional lookyoung spendwhatever attractive fashion;
+218        run;
+NOTE: PROC FACTOR data=WORK.MYVARIABLES
+
+NOTE: PROC FACTOR completed.
+219
+220        data myvariables;
+221        set myvariables;
+222        rename factor1 = allnatural;
+223        rename factor2 = attractiveness;
+224        rename my_id = resp_id;
+225        run;
+NOTE: DATA WORK.MYVARIABLES
+
+
+NOTE: There were 60 observations read from the data set WORK.MYVARIABLES.
+NOTE: The data set WORK.MYVARIABLES has 60 observations and 87 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+226
+227        /*K Means*/
+228        PROC FASTCLUS data = myvariables maxclusters=2;
+229        var allnatural attractiveness socialmedia ad_recall;
+230        run;
+NOTE: PROC FASTCLUS data=WORK.MYVARIABLES maxclusters=2
+
+231
+232        PROC FASTCLUS data = myvariables maxclusters=3;
+233        var allnatural attractiveness socialmedia ad_recall;
+234        run;
+NOTE: PROC FASTCLUS data=WORK.MYVARIABLES maxclusters=3
+
+235
+236        PROC FASTCLUS data = myvariables maxclusters=4;
+237        var allnatural attractiveness socialmedia ad_recall;
+238        run;
+NOTE: PROC FASTCLUS data=WORK.MYVARIABLES maxclusters=4
+
+239
+240        PROC FASTCLUS data = myvariables maxclusters=5;
+241        var allnatural attractiveness socialmedia ad_recall;
+242        run;
+NOTE: PROC FASTCLUS data=WORK.MYVARIABLES maxclusters=5
+
+243
+244        PROC FASTCLUS data = myvariables maxclusters=6;
+245        var allnatural attractiveness socialmedia ad_recall;
+246        run;
+NOTE: PROC FASTCLUS data=WORK.MYVARIABLES maxclusters=6
+
+247
+248        PROC FASTCLUS data = myvariables maxclusters=7;
+249        var allnatural attractiveness socialmedia ad_recall;
+250        run;
+NOTE: PROC FASTCLUS data=WORK.MYVARIABLES maxclusters=7
+
+251
+252        PROC FASTCLUS
+253        	data=myvariables
+254        	out = clustermeans
+255        	maxclusters=4;
+256        	var allnatural attractiveness socialmedia ad_recall;
+257        	run;
+NOTE: PROC FASTCLUS data=WORK.MYVARIABLES maxclusters=4
+
+258
+259        PROC CONTENTS
+260        	data=clustermeans;
+261        	run;
+NOTE: PROC CONTENTS data=WORK.CLUSTERMEANS
+
+262
+263        PROC SORT
+264        	data=clustermeans;
+265        	by cluster;
+266        	run;
+NOTE: PROC SORT data=WORK.CLUSTERMEANS
+
+NOTE: There were 60 observations read from the data set WORK.CLUSTERMEANS.
+NOTE: The data set WORK.CLUSTERMEANS has 60 observations and 89 variables.
+NOTE: PROC SORT statement used.
+267
+268        PROC MEANS
+269        	data=clustermeans;
+270        	var clinique sephora ulta apparel bravo onlineinfo orderonline cigarettes reason_antiage;
+271        	by cluster;
+272        	run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+273
+274        /*Gap Analysis*/
+275        PROC HPCLUS
+276        	data=myvariables
+277        	maxclusters=6
+278        	noc=abc(b=20 minclusters=2 align=pca criterion=firstpeak);
+279        	score out=mygapcluster;
+280        	input allnatural attractiveness socialmedia ad_recall / level=interval;
+281        	id resp_id allnatural attractiveness socialmedia ad_recall clinique sephora ulta apparel bravo onlineinfo orderonline cigarettes reason_antiage;
+282        	run;
+NOTE: PROC HPCLUS data=WORK.MYVARIABLES
+
+NOTE: The data set WORK.MYGAPCLUSTER has 60 observations and 16 variables.
+283
+284        PROC CONTENTS
+285        	data=mygapcluster;
+286        	run;
+NOTE: PROC CONTENTS data=WORK.MYGAPCLUSTER
+
+287
+288        PROC SORT
+289        	data=mygapcluster;
+290        	by _cluster_id_;
+291        	run;
+NOTE: PROC SORT data=WORK.MYGAPCLUSTER
+
+NOTE: There were 60 observations read from the data set WORK.MYGAPCLUSTER.
+NOTE: The data set WORK.MYGAPCLUSTER has 60 observations and 16 variables.
+NOTE: PROC SORT statement used.
+292
+293        PROC MEANS
+294        	data=mygapcluster;
+295        	by _cluster_id_;
+296        	var clinique sephora ulta apparel bravo onlineinfo orderonline cigarettes reason_antiage;
+297        	run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+298
+299
+300
+301
+302
