@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-11-30T00:00:00Z",
+  "_captured_run_id": "r_3e8e8df4f520450a88e7c8fc26ed0748",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CLUSTERMEANS has 60 observations and 89 variables.",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: The data set WORK.MYGAPCLUSTER has 60 observations and 16 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

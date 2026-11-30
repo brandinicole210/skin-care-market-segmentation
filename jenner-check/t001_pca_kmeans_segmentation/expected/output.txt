@@ -1,0 +1,1277 @@
+                                                   The Jenner System               04:20 Monday, November 30, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                        Gender
+
+                                                                Cumulative    Cumulative
+                            gender    Frequency    Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                            female           60    100.00           60       100.00
+
+                         The brand I use most often for moisturizers/creams/lotions is Clinique
+
+                                                                 Cumulative    Cumulative
+                           clinique    Frequency    Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                           no                 45     75.00           45        75.00
+                           yes                15     25.00           60       100.00
+
+                   When I shop for health and beauty care products, I look for organic/natural items
+
+                                                                          Cumulative    Cumulative
+                  naturalbeauty                 Frequency    Percent     Frequency      Percent
+                  -----------------------------------------------------------------------------------
+                  disagree alot                        12     20.00           12        20.00
+                  disagree a little                    12     20.00           24        40.00
+                  neither agree nor disagree           12     20.00           36        60.00
+                  agree a little                       12     20.00           48        80.00
+                  agree alot                           12     20.00           60       100.00
+
+                                      I make an effort to buy locally grown food
+
+                                                                          Cumulative    Cumulative
+                  localgrown                    Frequency    Percent     Frequency      Percent
+                  -----------------------------------------------------------------------------------
+                  disagree alot                        12     20.00           12        20.00
+                  disagree a little                    12     20.00           24        40.00
+                  neither agree nor disagree           12     20.00           36        60.00
+                  agree a little                       12     20.00           48        80.00
+                  agree alot                           12     20.00           60       100.00
+
+                                      I prefer foods without artificial additives
+
+                                                                          Cumulative    Cumulative
+                  artificial                    Frequency    Percent     Frequency      Percent
+                  -----------------------------------------------------------------------------------
+                  disagree alot                        12     20.00           12        20.00
+                  disagree a little                    12     20.00           24        40.00
+                  neither agree nor disagree           12     20.00           36        60.00
+                  agree a little                       12     20.00           48        80.00
+                  agree alot                           12     20.00           60       100.00
+
+                           Nutritional value is the most important factor in the foods I eat
+
+                                                                          Cumulative    Cumulative
+                  nutritional                   Frequency    Percent     Frequency      Percent
+                  -----------------------------------------------------------------------------------
+                  disagree alot                        12     20.00           12        20.00
+                  disagree a little                    12     20.00           24        40.00
+                  neither agree nor disagree           12     20.00           36        60.00
+                  agree a little                       12     20.00           48        80.00
+                  agree alot                           12     20.00           60       100.00
+
+                                         It is important to keep looking young
+
+                                                                          Cumulative    Cumulative
+                  lookyoung                     Frequency    Percent     Frequency      Percent
+                  -----------------------------------------------------------------------------------
+                  disagree alot                        12     20.00           12        20.00
+                  disagree a little                    12     20.00           24        40.00
+                  neither agree nor disagree           12     20.00           36        60.00
+                  agree a little                       12     20.00           48        80.00
+                  agree alot                           12     20.00           60       100.00
+
+                             I will spend whatever I have to, to make myself look younger
+
+                                                                          Cumulative    Cumulative
+                  spendwhatever                 Frequency    Percent     Frequency      Percent
+                  -----------------------------------------------------------------------------------
+                  disagree alot                        12     20.00           12        20.00
+                  disagree a little                    12     20.00           24        40.00
+                  neither agree nor disagree           12     20.00           36        60.00
+                  agree a little                       12     20.00           48        80.00
+                  agree alot                           12     20.00           60       100.00
+
+                                     It is important to look attractive to others
+
+                                                                          Cumulative    Cumulative
+                  attractive                    Frequency    Percent     Frequency      Percent
+                  -----------------------------------------------------------------------------------
+                  disagree alot                        12     20.00           12        20.00
+                  disagree a little                    12     20.00           24        40.00
+                  neither agree nor disagree           12     20.00           36        60.00
+                  agree a little                       12     20.00           48        80.00
+                  agree alot                           12     20.00           60       100.00
+
+                                     I keep up with changes in styles and fashions
+
+                                                                          Cumulative    Cumulative
+                  fashion                       Frequency    Percent     Frequency      Percent
+                  -----------------------------------------------------------------------------------
+                  disagree alot                        12     20.00           12        20.00
+                  disagree a little                    12     20.00           24        40.00
+                  neither agree nor disagree           12     20.00           36        60.00
+                  agree a little                       12     20.00           48        80.00
+                  agree alot                           12     20.00           60       100.00
+
+                   I like to follow my favorite brands or companies on social media/networking sites
+
+                                                                          Cumulative    Cumulative
+                  socialmedia                   Frequency    Percent     Frequency      Percent
+                  -----------------------------------------------------------------------------------
+                  disagree alot                        12     20.00           12        20.00
+                  disagree a little                    12     20.00           24        40.00
+                  neither agree nor disagree           12     20.00           36        60.00
+                  agree a little                       12     20.00           48        80.00
+                  agree alot                           12     20.00           60       100.00
+
+                                     I remember advertised products when shopping
+
+                                                                          Cumulative    Cumulative
+                  ad_recall                     Frequency    Percent     Frequency      Percent
+                  -----------------------------------------------------------------------------------
+                  disagree alot                        12     20.00           12        20.00
+                  disagree a little                    12     20.00           24        40.00
+                  neither agree nor disagree           12     20.00           36        60.00
+                  agree a little                       12     20.00           48        80.00
+                  agree alot                           12     20.00           60       100.00
+
+                                      I've shopped at Sephora in the last 30 days
+
+                                                                 Cumulative    Cumulative
+                            sephora    Frequency    Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            no                40     66.67           40        66.67
+                            yes               20     33.33           60       100.00
+
+                                       I've shopped at Ulta in the last 30 days
+
+                                                               Cumulative    Cumulative
+                             ulta    Frequency    Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                             no             36     60.00           36        60.00
+                             yes            24     40.00           60       100.00
+
+                        I’ve spent $1000 or more on women’s apparel in the last three months
+
+                                                                 Cumulative    Cumulative
+                            apparel    Frequency    Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            no                52     86.67           52        86.67
+                            yes                8     13.33           60       100.00
+
+                                          I've viewed Bravo in the last 7 days
+
+                                                                Cumulative    Cumulative
+                             bravo    Frequency    Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             no              40     66.67           40        66.67
+                             yes             20     33.33           60       100.00
+
+                          I have gathered information online for shopping in the last 30 days
+
+                                                                  Cumulative    Cumulative
+                          onlineinfo    Frequency    Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          no                   30     50.00           30        50.00
+                          yes                  30     50.00           60       100.00
+
+                                   I've ordered cosmetics online in the last 3 months
+
+                                                                   Cumulative    Cumulative
+                          orderonline    Frequency    Percent     Frequency      Percent
+                          --------------------------------------------------------------------
+                          no                    40     66.67           40        66.67
+                          yes                   20     33.33           60       100.00
+
+                                                  I smoke cigarettes
+
+                                                                  Cumulative    Cumulative
+                          cigarettes    Frequency    Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          no                   53     88.33           53        88.33
+                          yes                   7     11.67           60       100.00
+
+                            I use facial cleansing/medicated products/toners for anti-aging
+
+                                                                    Cumulative    Cumulative
+                        reason_antiage    Frequency    Percent     Frequency      Percent
+                        -----------------------------------------------------------------------
+                        no                       48     80.00           48        80.00
+                        yes                      12     20.00           60       100.00
+                                                   The Jenner System               04:20 Monday, November 30, 2026     2
+
+
+                                                  The FACTOR Procedure
+
+                                      Initial Factor Method: Principal Components
+
+                                 4 factors will be retained by the MINEIGEN criterion.
+
+                     Eigenvalues of the Correlation Matrix: Total = 8.00000000 Average = 1.00000000
+                                         Eigenvalue   Difference   Proportion   Cumulative
+                              Factor 1       3.1899       1.0443       0.3987       0.3987
+                              Factor 2       2.1457       0.5212       0.2682       0.6670
+                              Factor 3       1.6245       0.5846       0.2031       0.8700
+                              Factor 4       1.0399       1.0399       0.1300       1.0000
+                              Factor 5       0.0000       0.0000       0.0000       1.0000
+                              Factor 6       0.0000       0.0000       0.0000       1.0000
+                              Factor 7       0.0000       0.0000       0.0000       1.0000
+                              Factor 8      -0.0000                   -0.0000       1.0000
+
+                                               Scree Plot of Eigenvalues
+
+                         Eigenvalue
+                             3.19 +*
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +        *
+                                  +
+                                  +
+                                  +                 *
+                                  +
+                                  +
+                                  +
+                                  +                         *
+                                  +
+                                  +
+                                  +
+                                  +
+                                  +
+                            -0.00 +----------------------------------*-------*--------*-------*
+                                  +------------------------------------------------------------
+                                   1.00                                                    8.00
+                                   Number
+
+                                                     Factor Pattern
+                                                                                                   Factor1    Factor2    Factor3    Factor4
+naturalbeauty When I shop for health and beauty care products, I look for organic/natural items    0.26400    0.80766   -0.39004   -0.35477
+localgrown    I make an effort to buy locally grown food                                           0.53909    0.61261    0.53971   -0.20691
+artificial    I prefer foods without artificial additives                                         -0.39068    0.86449    0.30822   -0.07086
+nutritional   Nutritional value is the most important factor in the foods I eat                   -0.92976    0.25188   -0.23148    0.13606
+lookyoung     It is important to keep looking young                                                0.92976   -0.25188    0.23148   -0.13606
+spendwhatever I will spend whatever I have to, to make myself look younger                        -0.65467    0.05683    0.69826    0.28391
+attractive    It is important to look attractive to others                                         0.35320    0.43038   -0.63682    0.53338
+fashion       I keep up with changes in styles and fashions                                        0.62828    0.23533    0.29293    0.68123
+
+                                           Variance Explained by Each Factor
+                                         Factor1    Factor2    Factor3    Factor4
+                                       3.1899391  2.1456834  1.6244879  1.0398896
+
+                                     Final Communality Estimates: Total = 8.000000
+              When I shop for health and beauty care products, I look for organic/natural items     1.0000
+              I make an effort to buy locally grown food                                            1.0000
+              I prefer foods without artificial additives                                           1.0000
+              Nutritional value is the most important factor in the foods I eat                     1.0000
+              It is important to keep looking young                                                 1.0000
+              I will spend whatever I have to, to make myself look younger                          1.0000
+              It is important to look attractive to others                                          1.0000
+              I keep up with changes in styles and fashions                                         1.0000
+
+                                                Rotation Method: Varimax
+
+                                            Orthogonal Transformation Matrix
+                                                      1          2          3          4
+                                1               0.86171    0.04987   -0.36045    0.35362
+                                2              -0.30295    0.84829   -0.33075    0.28149
+                                3               0.33313    0.45222    0.82670   -0.03289
+                                4              -0.23387   -0.27096    0.27793    0.89143
+
+                                                 Rotated Factor Pattern
+                                                                                                   Factor1    Factor2    Factor3    Factor4
+naturalbeauty When I shop for health and beauty care products, I look for organic/natural items   -0.06416    0.61804   -0.78333    0.01728
+localgrown    I make an effort to buy locally grown food                                           0.50713    0.84668   -0.00826    0.16087
+artificial    I prefer foods without artificial additives                                         -0.47930    0.87244    0.09001    0.03190
+nutritional   Nutritional value is the most important factor in the foods I eat                   -0.98643    0.02576    0.09827   -0.12898
+lookyoung     It is important to keep looking young                                                0.98643   -0.02576   -0.09827    0.12898
+spendwhatever I will spend whatever I have to, to make myself look younger                        -0.41514    0.25440    0.87334    0.01462
+attractive    It is important to look attractive to others                                        -0.16292   -0.04981   -0.64787    0.74245
+fashion       I keep up with changes in styles and fashions                                        0.40837    0.17883    0.12720    0.88604
+
+                                           Variance Explained by Each Factor
+                                         Factor1    Factor2    Factor3    Factor4
+                                       2.8027666  1.9605064  1.8397361  1.3969910
+
+                                     Final Communality Estimates: Total = 8.000000
+              When I shop for health and beauty care products, I look for organic/natural items     1.0000
+              I make an effort to buy locally grown food                                            1.0000
+              I prefer foods without artificial additives                                           1.0000
+              Nutritional value is the most important factor in the foods I eat                     1.0000
+              It is important to keep looking young                                                 1.0000
+              I will spend whatever I have to, to make myself look younger                          1.0000
+              It is important to look attractive to others                                          1.0000
+              I keep up with changes in styles and fashions                                         1.0000
+
+                            Squared Multiple Correlations of the Variables with Each Factor
+                                        Factor1    Factor2    Factor3    Factor4
+                                         1.0000     1.0000     1.0000     1.0000
+
+                                      Scoring Coefficients Estimated by Regression
+
+                                           Standardized Scoring Coefficients
+                                                                                                   Factor1    Factor2    Factor3    Factor4
+naturalbeauty When I shop for health and beauty care products, I look for organic/natural items   -0.04292    0.30730   -0.44763   -0.16100
+localgrown    I make an effort to buy locally grown food                                           0.21634    0.45478    0.06401   -0.04817
+artificial    I prefer foods without artificial additives                                         -0.14845    0.43993    0.04881    0.00312
+nutritional   Nutritional value is the most important factor in the foods I eat                   -0.36479   -0.01484   -0.01521    0.05130
+lookyoung     It is important to keep looking young                                                0.36479    0.01484    0.01521   -0.05130
+spendwhatever I will spend whatever I have to, to make myself look younger                        -0.10553    0.13263    0.49644    0.16412
+attractive    It is important to look attractive to others                                        -0.21590   -0.14059   -0.28777    0.56573
+fashion       I keep up with changes in styles and fashions                                        0.04335    0.00689    0.22387    0.67856
+                                                   The Jenner System               04:20 Monday, November 30, 2026     3
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=2  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -1.15487582     0.10597231     2.00000000     1.00000000
+2              1.47332024    -0.90285355     4.00000000     5.00000000
+
+Criterion Based on Final Seeds = 0.9328
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               36      0.9719            2.1643         2     3.2187
+2               24      0.9124            1.7864         1     3.2187
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+allnatural        1.00000      0.43278     0.815879     4.431217
+attractiveness      1.00000      0.99962     0.017687     0.018005
+I like to follow my favorite brands or companies on social media/networking sites      1.42615      1.37715     0.083333     0.090909
+I remember advertised products when shopping      1.42615      0.71919     0.750000     3.000000
+OVER-ALL          1.23164      0.94873     0.416705     0.714398
+
+Pseudo F Statistic = 41.44
+Approximate Expected Over-All R-Squared = 0.27481
+Cubic Clustering Criterion = 5.594
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -0.73133722     0.10767865     3.33333333     2.00000000
+2              1.09700583    -0.16151798     2.50000000     4.50000000
+
+                                              Cluster Standard Deviations                                               
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             0.461810943    1.130948976    1.264911064    0.828078671
+2             0.384408119    0.757280091    1.532261755    0.510753918
+
+                                                   The Jenner System               04:20 Monday, November 30, 2026     4
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=3  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -0.93966207    -1.25721801     5.00000000     2.00000000
+2              1.47332024    -0.90285355     4.00000000     5.00000000
+3             -0.09947378     1.47428167     3.00000000     3.00000000
+
+Criterion Based on Final Seeds = 0.6856
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               12      0.0000            0.0000         3     3.7329
+2               12      0.0000            0.0000         3     3.8477
+3               36      0.8976            2.0272         1     3.7329
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+allnatural        1.00000      0.61011     0.640387     1.780764
+attractiveness      1.00000      0.45088     0.803602     4.091710
+I like to follow my favorite brands or companies on social media/networking sites      1.42615      0.64889     0.800000     4.000000
+I remember advertised products when shopping      1.42615      0.99119     0.533333     1.142857
+OVER-ALL          1.23164      0.70339     0.684903     2.173628
+
+Pseudo F Statistic = 61.95
+Approximate Expected Over-All R-Squared = 0.47991
+Cubic Clustering Criterion = 9.344
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -0.93966207    -1.25721801     5.00000000     2.00000000
+2              1.47332024    -0.90285355     4.00000000     5.00000000
+3             -0.17788606     0.72002385     2.00000000     2.66666667
+
+                                              Cluster Standard Deviations                                               
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             0.000000000    0.000000000    0.000000000    0.000000000
+2             0.000000000    0.000000000    0.000000000    0.000000000
+3             0.778591911    0.575387160    0.828078671    1.264911064
+
+                                                   The Jenner System               04:20 Monday, November 30, 2026     5
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=4  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -0.93966207    -1.25721801     5.00000000     2.00000000
+2              1.47332024    -0.90285355     4.00000000     5.00000000
+3              0.72069142     0.57981758     1.00000000     4.00000000
+4             -1.15487582     0.10597231     2.00000000     1.00000000
+
+Criterion Based on Final Seeds = 0.4023
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               12      0.0000            0.0000         4     3.4503
+2               12      0.0000            0.0000         3     3.3655
+3               24      0.6497            1.2721         4     3.0407
+4               12      0.0000            0.0000         3     3.0407
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+allnatural        1.00000      0.26846     0.931593    13.618341
+attractiveness      1.00000      0.29278     0.918637    11.290653
+I like to follow my favorite brands or companies on social media/networking sites      1.42615      0.65465     0.800000     4.000000
+I remember advertised products when shopping      1.42615      0.32733     0.950000    19.000000
+OVER-ALL          1.23164      0.41639     0.891518     8.218151
+
+Pseudo F Statistic = 153.41
+Approximate Expected Over-All R-Squared = 0.56497
+Cubic Clustering Criterion = 26.087
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -0.93966207    -1.25721801     5.00000000     2.00000000
+2              1.47332024    -0.90285355     4.00000000     5.00000000
+3              0.31060882     1.02704963     2.00000000     3.50000000
+4             -1.15487582     0.10597231     2.00000000     1.00000000
+
+                                              Cluster Standard Deviations                                               
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             0.000000000    0.000000000    0.000000000    0.000000000
+2             0.000000000    0.000000000    0.000000000    0.000000000
+3             0.418902592    0.456851036    1.021507837    0.510753918
+4             0.000000000    0.000000000    0.000000000    0.000000000
+
+                                                   The Jenner System               04:20 Monday, November 30, 2026     6
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=5  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -0.93966207    -1.25721801     5.00000000     2.00000000
+2              1.47332024    -0.90285355     4.00000000     5.00000000
+3             -0.09947378     1.47428167     3.00000000     3.00000000
+4             -1.15487582     0.10597231     2.00000000     1.00000000
+5              0.72069142     0.57981758     1.00000000     4.00000000
+
+Criterion Based on Final Seeds = 0.0000
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               12      0.0000            0.0000         4     3.4503
+2               12      0.0000            0.0000         5     3.5728
+3               12      0.0000            0.0000         5     2.5442
+4               12      0.0000            0.0000         3     2.8260
+5               12      0.0000            0.0000         3     2.5442
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+allnatural        1.00000      0.00000     1.000000        Infty
+attractiveness      1.00000      0.00000     1.000000        Infty
+I like to follow my favorite brands or companies on social media/networking sites      1.42615      0.00000     1.000000        Infty
+I remember advertised products when shopping      1.42615      0.00000     1.000000        Infty
+OVER-ALL          1.23164      0.00000     1.000000        Infty
+
+Pseudo F Statistic = .
+Approximate Expected Over-All R-Squared = 0.63245
+Cubic Clustering Criterion = .
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -0.93966207    -1.25721801     5.00000000     2.00000000
+2              1.47332024    -0.90285355     4.00000000     5.00000000
+3             -0.09947378     1.47428167     3.00000000     3.00000000
+4             -1.15487582     0.10597231     2.00000000     1.00000000
+5              0.72069142     0.57981758     1.00000000     4.00000000
+
+                                              Cluster Standard Deviations                                               
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             0.000000000    0.000000000    0.000000000    0.000000000
+2             0.000000000    0.000000000    0.000000000    0.000000000
+3             0.000000000    0.000000000    0.000000000    0.000000000
+4             0.000000000    0.000000000    0.000000000    0.000000000
+5             0.000000000    0.000000000    0.000000000    0.000000000
+
+                                                   The Jenner System               04:20 Monday, November 30, 2026     7
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=6  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -0.93966207    -1.25721801     5.00000000     2.00000000
+2              1.47332024    -0.90285355     4.00000000     5.00000000
+3             -0.09947378     1.47428167     3.00000000     3.00000000
+4             -1.15487582     0.10597231     2.00000000     1.00000000
+5              0.72069142     0.57981758     1.00000000     4.00000000
+
+Criterion Based on Final Seeds = 0.0000
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               12      0.0000            0.0000         4     3.4503
+2               12      0.0000            0.0000         5     3.5728
+3               12      0.0000            0.0000         5     2.5442
+4               12      0.0000            0.0000         3     2.8260
+5               12      0.0000            0.0000         3     2.5442
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+allnatural        1.00000      0.00000     1.000000        Infty
+attractiveness      1.00000      0.00000     1.000000        Infty
+I like to follow my favorite brands or companies on social media/networking sites      1.42615      0.00000     1.000000        Infty
+I remember advertised products when shopping      1.42615      0.00000     1.000000        Infty
+OVER-ALL          1.23164      0.00000     1.000000        Infty
+
+Pseudo F Statistic = .
+Approximate Expected Over-All R-Squared = 0.63245
+Cubic Clustering Criterion = .
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -0.93966207    -1.25721801     5.00000000     2.00000000
+2              1.47332024    -0.90285355     4.00000000     5.00000000
+3             -0.09947378     1.47428167     3.00000000     3.00000000
+4             -1.15487582     0.10597231     2.00000000     1.00000000
+5              0.72069142     0.57981758     1.00000000     4.00000000
+
+                                              Cluster Standard Deviations                                               
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             0.000000000    0.000000000    0.000000000    0.000000000
+2             0.000000000    0.000000000    0.000000000    0.000000000
+3             0.000000000    0.000000000    0.000000000    0.000000000
+4             0.000000000    0.000000000    0.000000000    0.000000000
+5             0.000000000    0.000000000    0.000000000    0.000000000
+
+                                                   The Jenner System               04:20 Monday, November 30, 2026     8
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=7  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -0.93966207    -1.25721801     5.00000000     2.00000000
+2              1.47332024    -0.90285355     4.00000000     5.00000000
+3             -0.09947378     1.47428167     3.00000000     3.00000000
+4             -1.15487582     0.10597231     2.00000000     1.00000000
+5              0.72069142     0.57981758     1.00000000     4.00000000
+
+Criterion Based on Final Seeds = 0.0000
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               12      0.0000            0.0000         4     3.4503
+2               12      0.0000            0.0000         5     3.5728
+3               12      0.0000            0.0000         5     2.5442
+4               12      0.0000            0.0000         3     2.8260
+5               12      0.0000            0.0000         3     2.5442
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+allnatural        1.00000      0.00000     1.000000        Infty
+attractiveness      1.00000      0.00000     1.000000        Infty
+I like to follow my favorite brands or companies on social media/networking sites      1.42615      0.00000     1.000000        Infty
+I remember advertised products when shopping      1.42615      0.00000     1.000000        Infty
+OVER-ALL          1.23164      0.00000     1.000000        Infty
+
+Pseudo F Statistic = .
+Approximate Expected Over-All R-Squared = 0.63245
+Cubic Clustering Criterion = .
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -0.93966207    -1.25721801     5.00000000     2.00000000
+2              1.47332024    -0.90285355     4.00000000     5.00000000
+3             -0.09947378     1.47428167     3.00000000     3.00000000
+4             -1.15487582     0.10597231     2.00000000     1.00000000
+5              0.72069142     0.57981758     1.00000000     4.00000000
+
+                                              Cluster Standard Deviations                                               
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             0.000000000    0.000000000    0.000000000    0.000000000
+2             0.000000000    0.000000000    0.000000000    0.000000000
+3             0.000000000    0.000000000    0.000000000    0.000000000
+4             0.000000000    0.000000000    0.000000000    0.000000000
+5             0.000000000    0.000000000    0.000000000    0.000000000
+
+                                                   The Jenner System               04:20 Monday, November 30, 2026     9
+
+
+                                                 The FASTCLUS Procedure
+                                    Replace=FULL  Radius=0  Maxclusters=4  Maxiter=1                                    
+
+                                                     Initial Seeds                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -0.93966207    -1.25721801     5.00000000     2.00000000
+2              1.47332024    -0.90285355     4.00000000     5.00000000
+3              0.72069142     0.57981758     1.00000000     4.00000000
+4             -1.15487582     0.10597231     2.00000000     1.00000000
+
+Criterion Based on Final Seeds = 0.4023
+
+                                                    Cluster Summary                                                     
+
+Cluster  Frequency     RMS Std  Maximum Distance   Nearest   Centroid
+                     Deviation         from Seed   Cluster   Distance
+---------------------------------------------------------------------
+1               12      0.0000            0.0000         4     3.4503
+2               12      0.0000            0.0000         3     3.3655
+3               24      0.6497            1.2721         4     3.0407
+4               12      0.0000            0.0000         3     3.0407
+
+                                                Statistics for Variables                                                
+
+Variable        Total STD   Within STD    R-Squared  RSQ/(1-RSQ)
+----------------------------------------------------------------
+allnatural        1.00000      0.26846     0.931593    13.618341
+attractiveness      1.00000      0.29278     0.918637    11.290653
+I like to follow my favorite brands or companies on social media/networking sites      1.42615      0.65465     0.800000     4.000000
+I remember advertised products when shopping      1.42615      0.32733     0.950000    19.000000
+OVER-ALL          1.23164      0.41639     0.891518     8.218151
+
+Pseudo F Statistic = 153.41
+Approximate Expected Over-All R-Squared = 0.56497
+Cubic Clustering Criterion = 26.087
+WARNING: The two values above are invalid for correlated variables.
+
+                                                     Cluster Means                                                      
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             -0.93966207    -1.25721801     5.00000000     2.00000000
+2              1.47332024    -0.90285355     4.00000000     5.00000000
+3              0.31060882     1.02704963     2.00000000     3.50000000
+4             -1.15487582     0.10597231     2.00000000     1.00000000
+
+                                              Cluster Standard Deviations                                               
+
+Cluster        allnatural attractiveness I like to follow my favorite brands or companies on social media/networking sites I remember advertised products when shopping
+----------------------------------------------------------------------
+1             0.000000000    0.000000000    0.000000000    0.000000000
+2             0.000000000    0.000000000    0.000000000    0.000000000
+3             0.418902592    0.456851036    1.021507837    0.510753918
+4             0.000000000    0.000000000    0.000000000    0.000000000
+
+                                                   The Jenner System               04:20 Monday, November 30, 2026    10
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.CLUSTERMEANS      Observations          60
+                          Member Type          DATA                   Variables             89
+                          Engine               PARQUET                Indexes               0
+                          Created              11/30/2026 04:20:30    Deleted Observations  0
+                          Last Modified        11/30/2026 04:20:30    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label                FASTCLUS Output
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                               Engine/Host Dependent Information
+
+Filename           /tmp/work/r_3e8e8df4f520450a88e7c8fc26ed0748/work/2781c1ab-73b2-4034-9a8e-ea37a3aaa916/clustermeans.parquet
+Inode Number       908745
+Access Permission  rw-r--r--
+File Size (bytes)  58690
+
+
+                                            Alphabetic List of Variables and Attributes
+
+ #   Variable                        Type   Len   Label
+
+81   ad_recall                       Num      8   I remember advertised products when shopping
+47   ad_recall_agree_alot            Num      8
+48   ad_recall_agree_little          Num      8
+51   ad_recall_disagree_alot         Num      8
+50   ad_recall_disagree_little       Num      8
+49   ad_recall_neither               Num      8
+84   allnatural                      Num      8
+66   apparel                         Num      8   I’ve spent $1000 or more on women’s apparel in the last three months
+74   artificial                      Num      8   I prefer foods without artificial additives
+12   artificial_agree_alot           Num      8
+13   artificial_agree_little         Num      8
+16   artificial_disagree_alot        Num      8
+15   artificial_disagree_little      Num      8
+14   artificial_neither              Num      8
+78   attractive                      Num      8   It is important to look attractive to others
+85   attractiveness                  Num      8
+32   attractive_agree_alot           Num      8
+33   attractive_agree_little         Num      8
+36   attractive_disagree_alot        Num      8
+35   attractive_disagree_little      Num      8
+34   attractive_neither              Num      8
+67   bravo                           Num      8   I've viewed Bravo in the last 7 days
+83   careful                         Num      8   I'm careful with money
+57   careful_agree_alot              Num      8
+58   careful_agree_little            Num      8
+61   careful_disagree_alot           Num      8
+60   careful_disagree_little         Num      8
+59   careful_neither                 Num      8
+70   cigarettes                      Num      8   I smoke cigarettes
+63   clinique                        Num      8   The brand I use most often for moisturizers/creams/lotions is Clinique
+88   CLUSTER                         Num      8
+89   DISTANCE                        Num      8
+86   Factor3                         Num      8
+87   Factor4                         Num      8
+79   fashion                         Num      8   I keep up with changes in styles and fashions
+37   fashion_agree_alot              Num      8
+38   fashion_agree_little            Num      8
+41   fashion_disagree_alot           Num      8
+40   fashion_disagree_little         Num      8
+39   fashion_neither                 Num      8
+62   gender                          Num      8   Gender
+73   localgrown                      Num      8   I make an effort to buy locally grown food
+ 7   localgrown_agree_alot           Num      8
+ 8   localgrown_agree_little         Num      8
+11   localgrown_disagree_alot        Num      8
+10   localgrown_disagree_little      Num      8
+ 9   localgrown_neither              Num      8
+76   lookyoung                       Num      8   It is important to keep looking young
+22   lookyoung_agree_alot            Num      8
+23   lookyoung_agree_little          Num      8
+26   lookyoung_disagree_alot         Num      8
+25   lookyoung_disagree_little       Num      8
+24   lookyoung_neither               Num      8
+72   naturalbeauty                   Num      8   When I shop for health and beauty care products, I look for organic/natural items
+ 2   naturalbeauty_agree_alot        Num      8
+ 3   naturalbeauty_agree_little      Num      8
+ 6   naturalbeauty_disagree_alot     Num      8
+ 5   naturalbeauty_disagree_little   Num      8
+ 4   naturalbeauty_neither           Num      8
+75   nutritional                     Num      8   Nutritional value is the most important factor in the foods I eat
+17   nutritional_agree_alot          Num      8
+18   nutritional_agree_little        Num      8
+21   nutritional_disagree_alot       Num      8
+20   nutritional_disagree_little     Num      8
+19   nutritional_neither             Num      8
+68   onlineinfo                      Num      8   I have gathered information online for shopping in the last 30 days
+69   orderonline                     Num      8   I've ordered cosmetics online in the last 3 months
+82   price                           Num      8   Price isn't the most important factor - it is getting exactly what I want
+52   price_agree_alot                Num      8
+53   price_agree_little              Num      8
+56   price_disagree_alot             Num      8
+55   price_disagree_little           Num      8
+54   price_neither                   Num      8
+71   reason_antiage                  Num      8   I use facial cleansing/medicated products/toners for anti-aging
+ 1   resp_id                         Num      8
+64   sephora                         Num      8   I've shopped at Sephora in the last 30 days
+80   socialmedia                     Num      8   I like to follow my favorite brands or companies on social media/networking sites
+42   socialmedia_agree_alot          Num      8
+43   socialmedia_agree_little        Num      8
+46   socialmedia_disagree_alot       Num      8
+45   socialmedia_disagree_little     Num      8
+44   socialmedia_neither             Num      8
+77   spendwhatever                   Num      8   I will spend whatever I have to, to make myself look younger
+27   spendwhatever_agree_alot        Num      8
+28   spendwhatever_agree_little      Num      8
+31   spendwhatever_disagree_alot     Num      8
+30   spendwhatever_disagree_little   Num      8
+29   spendwhatever_neither           Num      8
+65   ulta                            Num      8   I've shopped at Ulta in the last 30 days
+
+                                                   The Jenner System               04:20 Monday, November 30, 2026    11
+
+------------------------------------------------------ CLUSTER=1 -------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+Variable        Label                                                                      N          Mean       Std Dev
+------------------------------------------------------------------------------------------------------------------------
+clinique        The brand I use most often for moisturizers/creams/lotions is Clinique    12     0.2500000     0.4522670
+sephora         I've shopped at Sephora in the last 30 days                               12     0.3333333     0.4923660
+ulta            I've shopped at Ulta in the last 30 days                                  12     1.0000000     0.0000000
+apparel         I’ve spent $1000 or more on women’s apparel in the last three months      12     0.1666667     0.3892495
+bravo           I've viewed Bravo in the last 7 days                                      12     0.3333333     0.4923660
+onlineinfo      I have gathered information online for shopping in the last 30 days       12     0.5000000     0.5222330
+orderonline     I've ordered cosmetics online in the last 3 months                        12     0.4166667     0.5149287
+cigarettes      I smoke cigarettes                                                        12     0.1666667     0.3892495
+reason_antiage  I use facial cleansing/medicated products/toners for anti-aging           12     0.0000000     0.0000000
+------------------------------------------------------------------------------------------------------------------------
+
+  Variable        Label                                                                          Minimum       Maximum
+  --------------------------------------------------------------------------------------------------------------------
+  clinique        The brand I use most often for moisturizers/creams/lotions is Clinique       0.0000000     1.0000000
+  sephora         I've shopped at Sephora in the last 30 days                                  0.0000000     1.0000000
+  ulta            I've shopped at Ulta in the last 30 days                                     1.0000000     1.0000000
+  apparel         I’ve spent $1000 or more on women’s apparel in the last three months         0.0000000     1.0000000
+  bravo           I've viewed Bravo in the last 7 days                                         0.0000000     1.0000000
+  onlineinfo      I have gathered information online for shopping in the last 30 days          0.0000000     1.0000000
+  orderonline     I've ordered cosmetics online in the last 3 months                           0.0000000     1.0000000
+  cigarettes      I smoke cigarettes                                                           0.0000000     1.0000000
+  reason_antiage  I use facial cleansing/medicated products/toners for anti-aging              0.0000000     0.0000000
+  --------------------------------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------ CLUSTER=2 -------------------------------------------------------
+
+Variable        Label                                                                      N          Mean       Std Dev
+------------------------------------------------------------------------------------------------------------------------
+clinique        The brand I use most often for moisturizers/creams/lotions is Clinique    12     0.2500000     0.4522670
+sephora         I've shopped at Sephora in the last 30 days                               12     0.3333333     0.4923660
+ulta            I've shopped at Ulta in the last 30 days                                  12     0.0000000     0.0000000
+apparel         I’ve spent $1000 or more on women’s apparel in the last three months      12     0.1666667     0.3892495
+bravo           I've viewed Bravo in the last 7 days                                      12     0.3333333     0.4923660
+onlineinfo      I have gathered information online for shopping in the last 30 days       12     0.5000000     0.5222330
+orderonline     I've ordered cosmetics online in the last 3 months                        12     0.3333333     0.4923660
+cigarettes      I smoke cigarettes                                                        12     0.0833333     0.2886751
+reason_antiage  I use facial cleansing/medicated products/toners for anti-aging           12     0.0000000     0.0000000
+------------------------------------------------------------------------------------------------------------------------
+
+  Variable        Label                                                                          Minimum       Maximum
+  --------------------------------------------------------------------------------------------------------------------
+  clinique        The brand I use most often for moisturizers/creams/lotions is Clinique       0.0000000     1.0000000
+  sephora         I've shopped at Sephora in the last 30 days                                  0.0000000     1.0000000
+  ulta            I've shopped at Ulta in the last 30 days                                     0.0000000     0.0000000
+  apparel         I’ve spent $1000 or more on women’s apparel in the last three months         0.0000000     1.0000000
+  bravo           I've viewed Bravo in the last 7 days                                         0.0000000     1.0000000
+  onlineinfo      I have gathered information online for shopping in the last 30 days          0.0000000     1.0000000
+  orderonline     I've ordered cosmetics online in the last 3 months                           0.0000000     1.0000000
+  cigarettes      I smoke cigarettes                                                           0.0000000     1.0000000
+  reason_antiage  I use facial cleansing/medicated products/toners for anti-aging              0.0000000     0.0000000
+  --------------------------------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------ CLUSTER=3 -------------------------------------------------------
+
+Variable        Label                                                                      N          Mean       Std Dev
+------------------------------------------------------------------------------------------------------------------------
+clinique        The brand I use most often for moisturizers/creams/lotions is Clinique    24     0.2500000     0.4423259
+sephora         I've shopped at Sephora in the last 30 days                               24     0.3333333     0.4815434
+ulta            I've shopped at Ulta in the last 30 days                                  24     0.5000000     0.5107539
+apparel         I’ve spent $1000 or more on women’s apparel in the last three months      24     0.0833333     0.2823299
+bravo           I've viewed Bravo in the last 7 days                                      24     0.3333333     0.4815434
+onlineinfo      I have gathered information online for shopping in the last 30 days       24     0.5000000     0.5107539
+orderonline     I've ordered cosmetics online in the last 3 months                        24     0.2916667     0.4643056
+cigarettes      I smoke cigarettes                                                        24     0.1250000     0.3378320
+reason_antiage  I use facial cleansing/medicated products/toners for anti-aging           24     0.5000000     0.5107539
+------------------------------------------------------------------------------------------------------------------------
+
+  Variable        Label                                                                          Minimum       Maximum
+  --------------------------------------------------------------------------------------------------------------------
+  clinique        The brand I use most often for moisturizers/creams/lotions is Clinique       0.0000000     1.0000000
+  sephora         I've shopped at Sephora in the last 30 days                                  0.0000000     1.0000000
+  ulta            I've shopped at Ulta in the last 30 days                                     0.0000000     1.0000000
+  apparel         I’ve spent $1000 or more on women’s apparel in the last three months         0.0000000     1.0000000
+  bravo           I've viewed Bravo in the last 7 days                                         0.0000000     1.0000000
+  onlineinfo      I have gathered information online for shopping in the last 30 days          0.0000000     1.0000000
+  orderonline     I've ordered cosmetics online in the last 3 months                           0.0000000     1.0000000
+  cigarettes      I smoke cigarettes                                                           0.0000000     1.0000000
+  reason_antiage  I use facial cleansing/medicated products/toners for anti-aging              0.0000000     1.0000000
+  --------------------------------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------ CLUSTER=4 -------------------------------------------------------
+
+Variable        Label                                                                      N          Mean       Std Dev
+------------------------------------------------------------------------------------------------------------------------
+clinique        The brand I use most often for moisturizers/creams/lotions is Clinique    12     0.2500000     0.4522670
+sephora         I've shopped at Sephora in the last 30 days                               12     0.3333333     0.4923660
+ulta            I've shopped at Ulta in the last 30 days                                  12     0.0000000     0.0000000
+apparel         I’ve spent $1000 or more on women’s apparel in the last three months      12     0.1666667     0.3892495
+bravo           I've viewed Bravo in the last 7 days                                      12     0.3333333     0.4923660
+onlineinfo      I have gathered information online for shopping in the last 30 days       12     0.5000000     0.5222330
+orderonline     I've ordered cosmetics online in the last 3 months                        12     0.3333333     0.4923660
+cigarettes      I smoke cigarettes                                                        12     0.0833333     0.2886751
+reason_antiage  I use facial cleansing/medicated products/toners for anti-aging           12     0.0000000     0.0000000
+------------------------------------------------------------------------------------------------------------------------
+
+  Variable        Label                                                                          Minimum       Maximum
+  --------------------------------------------------------------------------------------------------------------------
+  clinique        The brand I use most often for moisturizers/creams/lotions is Clinique       0.0000000     1.0000000
+  sephora         I've shopped at Sephora in the last 30 days                                  0.0000000     1.0000000
+  ulta            I've shopped at Ulta in the last 30 days                                     0.0000000     0.0000000
+  apparel         I’ve spent $1000 or more on women’s apparel in the last three months         0.0000000     1.0000000
+  bravo           I've viewed Bravo in the last 7 days                                         0.0000000     1.0000000
+  onlineinfo      I have gathered information online for shopping in the last 30 days          0.0000000     1.0000000
+  orderonline     I've ordered cosmetics online in the last 3 months                           0.0000000     1.0000000
+  cigarettes      I smoke cigarettes                                                           0.0000000     1.0000000
+  reason_antiage  I use facial cleansing/medicated products/toners for anti-aging              0.0000000     0.0000000
+  --------------------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System               04:20 Monday, November 30, 2026    12
+
+
+                                                  The HPCLUS Procedure
+
+Performance Information
+
+Execution Mode                  Single-Machine
+Number of Threads               2
+
+                                                   Model Information          
+
+                                          Maximum Iteration     10            
+                                          Stop Criterion        Cluster Change
+                                          Stop Criterion Value  0             
+                                          Clusters              5             
+                                          Seed Initialization   12345         
+                                          Distance              Euclidean     
+
+                                                Number of Observations        
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                    ABC Parameters               
+
+                                                             Reference           
+                                       Minimum   Maximum  Distribution  Alignment
+                                       Cluster   Cluster         Count  Method   
+                                      --------  --------  ------------  ---------
+                                             2         6            20  PCA      
+
+                                                    ABC Statistics                              
+
+                                 Logarithm of Within-Cluster SSE
+                                                                                             One
+                                                                            Simulation  Standard
+                         Number                                               Adjusted     Error
+                             of                                               Standard  Adjusted
+                       Clusters           Input        Reference       Gap   Deviation       Gap
+                       --------  --------------  ---------------  --------  ----------  --------
+                              2          5.3027           4.3482   -0.9544      0.0844   -1.0388
+                              3          4.8243           3.8180   -1.0064      0.4603   -1.4667
+                              4          3.6594           3.2434   -0.4160      0.9442   -1.3602
+                              5        -68.0966         -68.0966    0.0000      0.0000   -0.0000
+                              6        -68.0966         -68.0966    0.0000      0.0000   -0.0000
+
+                                              Estimated Number of Clusters
+
+                                                           Number
+                                                               of
+                                              Criterion  Clusters
+                                              ---------  --------
+                                              FIRSTPEAK         5
+
+                                                    Cluster Summary                                              
+
+                           Distance from Cluster Centroid to Observation
+                                                                                                         Distance
+                                                                                                               to
+                                                                                                          Nearest
+                                                                                     Standard   Nearest   Cluster
+       Cluster  Frequency         Maximum         Minimum        Average       SSE  Deviation   Cluster  Centroid
+      --------  ---------  --------------  --------------  -------------  --------  ---------  --------  --------
+             1         12          0.0000          0.0000         0.0000       0.0     0.0000         5    3.4503
+             2         12          0.0000          0.0000         0.0000       0.0     0.0000         4    2.5442
+             3         12          0.0000          0.0000         0.0000       0.0     0.0000         2    3.5728
+             4         12          0.0000          0.0000         0.0000       0.0     0.0000         2    2.5442
+             5         12          0.0000          0.0000         0.0000       0.0     0.0000         4    2.8260
+
+                                                  Iteration Statistics
+
+                                                  Iteration          
+                                                     Number       SSE
+                                                  ---------  --------
+                                                          0         0
+                                                          1  0.000000
+
+                                                Descriptive Statistics       
+
+                                                                     Standard
+                                          Variable            Mean  Deviation
+                                          --------------  --------  ---------
+                                          allnatural      0.000000   1.000000
+                                          attractiveness  0.000000   1.000000
+                                          socialmedia     3.000000   1.426148
+                                          ad_recall       3.000000   1.426148
+
+                                               Within Cluster Statistics          
+
+                                                                          Standard
+                                     Variable         Cluster      Mean  Deviation
+                                     --------------  --------  --------  ---------
+                                     allnatural             1   -0.9397     0.0000
+                                     allnatural             2    0.7207     0.0000
+                                     allnatural             3    1.4733     0.0000
+                                     allnatural             4   -0.0995     0.0000
+                                     allnatural             5   -1.1549     0.0000
+                                     attractiveness         1   -1.2572     0.0000
+                                     attractiveness         2    0.5798     0.0000
+                                     attractiveness         3   -0.9029     0.0000
+                                     attractiveness         4    1.4743     0.0000
+                                     attractiveness         5    0.1060     0.0000
+                                     socialmedia            1    5.0000     0.0000
+                                     socialmedia            2    1.0000     0.0000
+                                     socialmedia            3    4.0000     0.0000
+                                     socialmedia            4    3.0000     0.0000
+                                     socialmedia            5    2.0000     0.0000
+                                     ad_recall              1    2.0000     0.0000
+                                     ad_recall              2    4.0000     0.0000
+                                     ad_recall              3    5.0000     0.0000
+                                     ad_recall              4    3.0000     0.0000
+                                     ad_recall              5    1.0000     0.0000
+
+
+                                                   The Jenner System               04:20 Monday, November 30, 2026    13
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.MYGAPCLUSTER      Observations          60
+                          Member Type          DATA                   Variables             16
+                          Engine               PARQUET                Indexes               0
+                          Created              11/30/2026 04:20:30    Deleted Observations  0
+                          Last Modified        11/30/2026 04:20:30    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label                Cluster Scoring Results
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                               Engine/Host Dependent Information
+
+Filename           /tmp/work/r_3e8e8df4f520450a88e7c8fc26ed0748/work/2781c1ab-73b2-4034-9a8e-ea37a3aaa916/mygapcluster.parquet
+Inode Number       908745
+Access Permission  rw-r--r--
+File Size (bytes)  11291
+
+
+                                       Alphabetic List of Variables and Attributes
+
+ #    Variable          Type    Len    Label
+
+ 5    ad_recall         Num       8    I remember advertised products when shopping
+ 2    allnatural        Num       8
+ 9    apparel           Num       8    I’ve spent $1000 or more on women’s apparel in the last three months
+ 3    attractiveness    Num       8
+10    bravo             Num       8    I've viewed Bravo in the last 7 days
+13    cigarettes        Num       8    I smoke cigarettes
+ 6    clinique          Num       8    The brand I use most often for moisturizers/creams/lotions is Clinique
+11    onlineinfo        Num       8    I have gathered information online for shopping in the last 30 days
+12    orderonline       Num       8    I've ordered cosmetics online in the last 3 months
+14    reason_antiage    Num       8    I use facial cleansing/medicated products/toners for anti-aging
+ 1    resp_id           Num       8
+ 7    sephora           Num       8    I've shopped at Sephora in the last 30 days
+ 4    socialmedia       Num       8    I like to follow my favorite brands or companies on social media/networking sites
+ 8    ulta              Num       8    I've shopped at Ulta in the last 30 days
+15    _CLUSTER_ID_      Num       8
+16    _DISTANCE_        Num       8
+
+                                                   The Jenner System               04:20 Monday, November 30, 2026    14
+
+---------------------------------------------------- _CLUSTER_ID_=1 ----------------------------------------------------
+
+                                                  The MEANS Procedure
+
+Variable        Label                                                                      N          Mean       Std Dev
+------------------------------------------------------------------------------------------------------------------------
+clinique        The brand I use most often for moisturizers/creams/lotions is Clinique    12     0.2500000     0.4522670
+sephora         I've shopped at Sephora in the last 30 days                               12     0.3333333     0.4923660
+ulta            I've shopped at Ulta in the last 30 days                                  12     1.0000000     0.0000000
+apparel         I’ve spent $1000 or more on women’s apparel in the last three months      12     0.1666667     0.3892495
+bravo           I've viewed Bravo in the last 7 days                                      12     0.3333333     0.4923660
+onlineinfo      I have gathered information online for shopping in the last 30 days       12     0.5000000     0.5222330
+orderonline     I've ordered cosmetics online in the last 3 months                        12     0.4166667     0.5149287
+cigarettes      I smoke cigarettes                                                        12     0.1666667     0.3892495
+reason_antiage  I use facial cleansing/medicated products/toners for anti-aging           12     0.0000000     0.0000000
+------------------------------------------------------------------------------------------------------------------------
+
+  Variable        Label                                                                          Minimum       Maximum
+  --------------------------------------------------------------------------------------------------------------------
+  clinique        The brand I use most often for moisturizers/creams/lotions is Clinique       0.0000000     1.0000000
+  sephora         I've shopped at Sephora in the last 30 days                                  0.0000000     1.0000000
+  ulta            I've shopped at Ulta in the last 30 days                                     1.0000000     1.0000000
+  apparel         I’ve spent $1000 or more on women’s apparel in the last three months         0.0000000     1.0000000
+  bravo           I've viewed Bravo in the last 7 days                                         0.0000000     1.0000000
+  onlineinfo      I have gathered information online for shopping in the last 30 days          0.0000000     1.0000000
+  orderonline     I've ordered cosmetics online in the last 3 months                           0.0000000     1.0000000
+  cigarettes      I smoke cigarettes                                                           0.0000000     1.0000000
+  reason_antiage  I use facial cleansing/medicated products/toners for anti-aging              0.0000000     0.0000000
+  --------------------------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------- _CLUSTER_ID_=2 ----------------------------------------------------
+
+Variable        Label                                                                      N          Mean       Std Dev
+------------------------------------------------------------------------------------------------------------------------
+clinique        The brand I use most often for moisturizers/creams/lotions is Clinique    12     0.2500000     0.4522670
+sephora         I've shopped at Sephora in the last 30 days                               12     0.3333333     0.4923660
+ulta            I've shopped at Ulta in the last 30 days                                  12     1.0000000     0.0000000
+apparel         I’ve spent $1000 or more on women’s apparel in the last three months      12     0.0833333     0.2886751
+bravo           I've viewed Bravo in the last 7 days                                      12     0.3333333     0.4923660
+onlineinfo      I have gathered information online for shopping in the last 30 days       12     0.5000000     0.5222330
+orderonline     I've ordered cosmetics online in the last 3 months                        12     0.3333333     0.4923660
+cigarettes      I smoke cigarettes                                                        12     0.0833333     0.2886751
+reason_antiage  I use facial cleansing/medicated products/toners for anti-aging           12     1.0000000     0.0000000
+------------------------------------------------------------------------------------------------------------------------
+
+  Variable        Label                                                                          Minimum       Maximum
+  --------------------------------------------------------------------------------------------------------------------
+  clinique        The brand I use most often for moisturizers/creams/lotions is Clinique       0.0000000     1.0000000
+  sephora         I've shopped at Sephora in the last 30 days                                  0.0000000     1.0000000
+  ulta            I've shopped at Ulta in the last 30 days                                     1.0000000     1.0000000
+  apparel         I’ve spent $1000 or more on women’s apparel in the last three months         0.0000000     1.0000000
+  bravo           I've viewed Bravo in the last 7 days                                         0.0000000     1.0000000
+  onlineinfo      I have gathered information online for shopping in the last 30 days          0.0000000     1.0000000
+  orderonline     I've ordered cosmetics online in the last 3 months                           0.0000000     1.0000000
+  cigarettes      I smoke cigarettes                                                           0.0000000     1.0000000
+  reason_antiage  I use facial cleansing/medicated products/toners for anti-aging              1.0000000     1.0000000
+  --------------------------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------- _CLUSTER_ID_=3 ----------------------------------------------------
+
+Variable        Label                                                                      N          Mean       Std Dev
+------------------------------------------------------------------------------------------------------------------------
+clinique        The brand I use most often for moisturizers/creams/lotions is Clinique    12     0.2500000     0.4522670
+sephora         I've shopped at Sephora in the last 30 days                               12     0.3333333     0.4923660
+ulta            I've shopped at Ulta in the last 30 days                                  12     0.0000000     0.0000000
+apparel         I’ve spent $1000 or more on women’s apparel in the last three months      12     0.1666667     0.3892495
+bravo           I've viewed Bravo in the last 7 days                                      12     0.3333333     0.4923660
+onlineinfo      I have gathered information online for shopping in the last 30 days       12     0.5000000     0.5222330
+orderonline     I've ordered cosmetics online in the last 3 months                        12     0.3333333     0.4923660
+cigarettes      I smoke cigarettes                                                        12     0.0833333     0.2886751
+reason_antiage  I use facial cleansing/medicated products/toners for anti-aging           12     0.0000000     0.0000000
+------------------------------------------------------------------------------------------------------------------------
+
+  Variable        Label                                                                          Minimum       Maximum
+  --------------------------------------------------------------------------------------------------------------------
+  clinique        The brand I use most often for moisturizers/creams/lotions is Clinique       0.0000000     1.0000000
+  sephora         I've shopped at Sephora in the last 30 days                                  0.0000000     1.0000000
+  ulta            I've shopped at Ulta in the last 30 days                                     0.0000000     0.0000000
+  apparel         I’ve spent $1000 or more on women’s apparel in the last three months         0.0000000     1.0000000
+  bravo           I've viewed Bravo in the last 7 days                                         0.0000000     1.0000000
+  onlineinfo      I have gathered information online for shopping in the last 30 days          0.0000000     1.0000000
+  orderonline     I've ordered cosmetics online in the last 3 months                           0.0000000     1.0000000
+  cigarettes      I smoke cigarettes                                                           0.0000000     1.0000000
+  reason_antiage  I use facial cleansing/medicated products/toners for anti-aging              0.0000000     0.0000000
+  --------------------------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------- _CLUSTER_ID_=4 ----------------------------------------------------
+
+Variable        Label                                                                      N          Mean       Std Dev
+------------------------------------------------------------------------------------------------------------------------
+clinique        The brand I use most often for moisturizers/creams/lotions is Clinique    12     0.2500000     0.4522670
+sephora         I've shopped at Sephora in the last 30 days                               12     0.3333333     0.4923660
+ulta            I've shopped at Ulta in the last 30 days                                  12     0.0000000     0.0000000
+apparel         I’ve spent $1000 or more on women’s apparel in the last three months      12     0.0833333     0.2886751
+bravo           I've viewed Bravo in the last 7 days                                      12     0.3333333     0.4923660
+onlineinfo      I have gathered information online for shopping in the last 30 days       12     0.5000000     0.5222330
+orderonline     I've ordered cosmetics online in the last 3 months                        12     0.2500000     0.4522670
+cigarettes      I smoke cigarettes                                                        12     0.1666667     0.3892495
+reason_antiage  I use facial cleansing/medicated products/toners for anti-aging           12     0.0000000     0.0000000
+------------------------------------------------------------------------------------------------------------------------
+
+  Variable        Label                                                                          Minimum       Maximum
+  --------------------------------------------------------------------------------------------------------------------
+  clinique        The brand I use most often for moisturizers/creams/lotions is Clinique       0.0000000     1.0000000
+  sephora         I've shopped at Sephora in the last 30 days                                  0.0000000     1.0000000
+  ulta            I've shopped at Ulta in the last 30 days                                     0.0000000     0.0000000
+  apparel         I’ve spent $1000 or more on women’s apparel in the last three months         0.0000000     1.0000000
+  bravo           I've viewed Bravo in the last 7 days                                         0.0000000     1.0000000
+  onlineinfo      I have gathered information online for shopping in the last 30 days          0.0000000     1.0000000
+  orderonline     I've ordered cosmetics online in the last 3 months                           0.0000000     1.0000000
+  cigarettes      I smoke cigarettes                                                           0.0000000     1.0000000
+  reason_antiage  I use facial cleansing/medicated products/toners for anti-aging              0.0000000     0.0000000
+  --------------------------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------- _CLUSTER_ID_=5 ----------------------------------------------------
+
+Variable        Label                                                                      N          Mean       Std Dev
+------------------------------------------------------------------------------------------------------------------------
+clinique        The brand I use most often for moisturizers/creams/lotions is Clinique    12     0.2500000     0.4522670
+sephora         I've shopped at Sephora in the last 30 days                               12     0.3333333     0.4923660
+ulta            I've shopped at Ulta in the last 30 days                                  12     0.0000000     0.0000000
+apparel         I’ve spent $1000 or more on women’s apparel in the last three months      12     0.1666667     0.3892495
+bravo           I've viewed Bravo in the last 7 days                                      12     0.3333333     0.4923660
+onlineinfo      I have gathered information online for shopping in the last 30 days       12     0.5000000     0.5222330
+orderonline     I've ordered cosmetics online in the last 3 months                        12     0.3333333     0.4923660
+cigarettes      I smoke cigarettes                                                        12     0.0833333     0.2886751
+reason_antiage  I use facial cleansing/medicated products/toners for anti-aging           12     0.0000000     0.0000000
+------------------------------------------------------------------------------------------------------------------------
+
+  Variable        Label                                                                          Minimum       Maximum
+  --------------------------------------------------------------------------------------------------------------------
+  clinique        The brand I use most often for moisturizers/creams/lotions is Clinique       0.0000000     1.0000000
+  sephora         I've shopped at Sephora in the last 30 days                                  0.0000000     1.0000000
+  ulta            I've shopped at Ulta in the last 30 days                                     0.0000000     0.0000000
+  apparel         I’ve spent $1000 or more on women’s apparel in the last three months         0.0000000     1.0000000
+  bravo           I've viewed Bravo in the last 7 days                                         0.0000000     1.0000000
+  onlineinfo      I have gathered information online for shopping in the last 30 days          0.0000000     1.0000000
+  orderonline     I've ordered cosmetics online in the last 3 months                           0.0000000     1.0000000
+  cigarettes      I smoke cigarettes                                                           0.0000000     1.0000000
+  reason_antiage  I use facial cleansing/medicated products/toners for anti-aging              0.0000000     0.0000000
+  --------------------------------------------------------------------------------------------------------------------
+
